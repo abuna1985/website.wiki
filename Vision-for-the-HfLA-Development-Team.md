@@ -26,6 +26,10 @@ The Goal of the current website is 2 outcomes:
 
 1. Because we have many, many stakeholders (Project Managers from all the projects/Bonnie/Design), our priorities change every week
 2. More than half of the issues within the `prioritized backlog` were made from previous teams/leadership. Before we incorporated more structure into our issues. Some may not be clear or even really helpful now.
+    1. Ideally we need the following 3 issue types:
+         1. Maintaining site features/update information (requests from outside project managers)
+         2. Experimental prototyping(requests from tech lead)
+         3. creating or recoding elements (site components - requests from tech lead, Bonnie, design)
 3. We have a bit of documentation, but not enough to understand how to claim an issue, what to do after a good first issue or updated documentation on what our focus is.
 
 ## What can we do about it?
