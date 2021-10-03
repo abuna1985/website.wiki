@@ -72,8 +72,8 @@ Good news. We as a dev team have the ability to make this a more practical and r
 
 **NOTE**: If anyone is interested in helping with these issues, please let me know and I will be happy for you to take the lead on an issue.
 
-### 3. In meeting celebrations/wins
-* We are going to have a section in the Sunday meeting for celebrating wins like sending pull requests, updating features/creating page(s). I basically want to shout out for any contribution to the repo. 
+### 3. Weekly meeting celebrations/wins
+* We are going to have a section in the Sunday meeting for celebrating wins like sending pull requests, updating features/creating page(s). I basically want to recognize/shout out to any contribution made in the repo. 
     * I am also going to do a weekly Slack message after the meeting celebrating wins.
 
 ### 4. Make clear what is a priority in the prioritized backlog
