@@ -20,7 +20,7 @@ The Goal of the current website is 2 outcomes:
     * With moving our repo to a dev environment, we now take back control of prototyping.
         * My hope is that we can start prototyping within the dev team (with an understanding that 50%-75% may just not be added to the final site
         * But this allows us to prototype functionality and provides design requirements to the design team that fit what we can create.
-### 3. A Clear Understanding Of Working In GitHub With A Dev Team
+### 3. A Clear Understanding Of Working In Git and GitHub With A Dev Team
 * I want our team to be comfortable working within a repo that has 10-20 people working in it simultaneously.
     * VSCode has a git user interface that has forms/menus to complete adds/commits
     * There is also GitHub Desktop that makes a graphical user interface (forms/buttons) instead of using the command line
