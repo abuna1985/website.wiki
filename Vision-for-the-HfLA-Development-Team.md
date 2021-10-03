@@ -10,8 +10,10 @@ The Goal of the current website is 2 outcomes:
 
 ## What I Would Hope You Get Out Of Being On This Team
 
-1. An inclusive professional environment where you feel the ability to contribute at a level that is comfortable with you.
-   1. Even if you just do 2 pull request contributions (good first and second issue) and jump to a new team, I want to make sure this was a value-added experience that you can use in a job interview.
+### 1. An Inclusive and Professional environment
+
+* I would like our team to provide an inclusive professional environment where you feel the ability to contribute at a level that is comfortable with you.
+   * Even if you just do 2 pull request contributions (good first and second issue) and jump to a new team, I want to make sure this was a value-added experience that you can use in a job interview.
 2. The freedom to explore and experiment with modernizing (ES6) current elements and building new ones with semantic HTML/Sass
     1. Our design system is not implemented, but it is because we have not really determined a standard for our elements (site components)
     2. With moving our repo to a dev environment, we now take back control of prototyping.
