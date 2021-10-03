@@ -29,7 +29,7 @@ The Goal of the current website is 2 outcomes:
   
 ## What is not working now?
 
-### 1. Our current system of project maintenance (its not fun)
+### 1. Our current system of project maintenance (it's not fun)
 * Because we have many, many stakeholders (Project Managers from all the projects/Bonnie/Design), our priorities change every week, we are starting to grow a large backlog of issue
 * More than half of the issues within the `prioritized backlog` were created by previous teams/leadership. Before we incorporated more structure into our issues. Some may not be clear or even really helpful now.
     * Ideally we need the following 4 issue types:
@@ -87,6 +87,11 @@ Good news. We as a dev team have the ability to make this a more practical and r
     * I was thinking Tuesday from 3 PM-7 PM and 8 PM - 10 PM
         * I can do it on weekday mornings/evening or Sunday if there is a more preferred time.
 
+### 6. Design liaison
+* Ava attended the Hack for LA Website design team meeting on Thursday at 5 PM
+* I would like to continue to have a design liaison who attends the meetings and provides developer context.
+    * If you would like to represent the dev team in design meetings, please let me know.
+    * I will be the interim design liaison until a permanent choice is made.
 
 **NOTE**: I want to remove the BDFL (Benevolent Dictator for Life) structure we currently have and create a more collaborative environment. But that takes buy-in from the whole team. That is why I want to create more Slack updates so everyone has access to our status as a development team. I don't making a meeting to hinder your ability to contribute.
 
